@@ -1,1 +1,1 @@
-Welcome to the mobile-test-platform wiki!
+- Add client<->server pining to reduce time of wasted resources.
